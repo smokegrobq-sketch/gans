@@ -1,0 +1,11 @@
+
+{% extends "catalog/base.html" %}
+{% block title %}Головна — ShopSite{% endblock %}
+{% block content %}
+<h1 class="mb-4">Головна</h1>
+<p>Список посилань:</p>
+<ul>
+    <li><a href="{% url 'catalog:product_list' %}">Список товарів</a></li>
+    <li><a href="{% url 'catalog:first_category' %}">Перша категорія</a></li>
+</ul>
+{% endblock %}

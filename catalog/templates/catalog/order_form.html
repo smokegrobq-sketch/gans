@@ -1,0 +1,12 @@
+
+{% extends "catalog/base.html" %}
+{% block title %}Замовлення — ShopSite{% endblock %}
+{% block content %}
+<a class="btn btn-link p-0 mb-3" href="{% url 'catalog:home' %}">← На головну</a>
+<h1 class="mb-3">Оформлення замовлення: {{ product.name }}</h1>
+<form method="post" class="card p-3">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Підтвердити покупку</button>
+</form>
+{% endblock %}

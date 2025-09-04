@@ -1,0 +1,13 @@
+
+{% extends "catalog/base.html" %}
+{% block title %}{{ product.name }} — ShopSite{% endblock %}
+{% block content %}
+<a class="btn btn-link p-0 mb-3" href="{% url 'catalog:home' %}">← На головну</a>
+<h1 class="mb-3">{{ product.name }}</h1>
+<p class="text-muted">Категорія: {{ product.category.name }}</p>
+<p>{{ product.description }}</p>
+<p class="h5">Ціна: {{ product.price }} ₴</p>
+<div class="mt-3">
+    <a class="btn btn-success" href="{% url 'catalog:order_create' slug=product.slug %}">Купити</a>
+</div>
+{% endblock %}

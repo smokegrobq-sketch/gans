@@ -1,0 +1,190 @@
+[
+  {
+    "model": "catalog.category",
+    "pk": 1,
+    "fields": {
+      "name": "Ноутбуки",
+      "slug": "notebooks",
+      "description": "Мобільні комп'ютери"
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 2,
+    "fields": {
+      "name": "Смартфони",
+      "slug": "smartphones",
+      "description": "Смартфони на будь-який смак"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+      "category": 1,
+      "name": "Товар 1",
+      "slug": "tovar-1",
+      "description": "Опис товару 1.",
+      "price": "1009.00",
+      "stock": 11,
+      "is_available": true,
+      "color": "black",
+      "rating": 4.0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 2,
+    "fields": {
+      "category": 1,
+      "name": "Товар 2",
+      "slug": "tovar-2",
+      "description": "Опис товару 2.",
+      "price": "1019.00",
+      "stock": 12,
+      "is_available": true,
+      "color": "black",
+      "rating": 4.0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 3,
+    "fields": {
+      "category": 1,
+      "name": "Товар 3",
+      "slug": "tovar-3",
+      "description": "Опис товару 3.",
+      "price": "1029.00",
+      "stock": 13,
+      "is_available": true,
+      "color": "black",
+      "rating": 4.0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 4,
+    "fields": {
+      "category": 1,
+      "name": "Товар 4",
+      "slug": "tovar-4",
+      "description": "Опис товару 4.",
+      "price": "1039.00",
+      "stock": 14,
+      "is_available": true,
+      "color": "black",
+      "rating": 4.0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 5,
+    "fields": {
+      "category": 1,
+      "name": "Товар 5",
+      "slug": "tovar-5",
+      "description": "Опис товару 5.",
+      "price": "1049.00",
+      "stock": 15,
+      "is_available": true,
+      "color": "black",
+      "rating": 4.0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 6,
+    "fields": {
+      "category": 2,
+      "name": "Товар 6",
+      "slug": "tovar-6",
+      "description": "Опис товару 6.",
+      "price": "1059.00",
+      "stock": 16,
+      "is_available": true,
+      "color": "black",
+      "rating": 4.0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 7,
+    "fields": {
+      "category": 2,
+      "name": "Товар 7",
+      "slug": "tovar-7",
+      "description": "Опис товару 7.",
+      "price": "1069.00",
+      "stock": 17,
+      "is_available": true,
+      "color": "black",
+      "rating": 4.0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 8,
+    "fields": {
+      "category": 2,
+      "name": "Товар 8",
+      "slug": "tovar-8",
+      "description": "Опис товару 8.",
+      "price": "1079.00",
+      "stock": 18,
+      "is_available": true,
+      "color": "black",
+      "rating": 4.0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 9,
+    "fields": {
+      "category": 2,
+      "name": "Товар 9",
+      "slug": "tovar-9",
+      "description": "Опис товару 9.",
+      "price": "1089.00",
+      "stock": 19,
+      "is_available": true,
+      "color": "black",
+      "rating": 4.0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 10,
+    "fields": {
+      "category": 2,
+      "name": "Товар 10",
+      "slug": "tovar-10",
+      "description": "Опис товару 10.",
+      "price": "1099.00",
+      "stock": 20,
+      "is_available": true,
+      "color": "black",
+      "rating": 4.0,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    }
+  }
+]

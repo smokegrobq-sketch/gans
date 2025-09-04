@@ -1,0 +1,8 @@
+
+{% extends "catalog/base.html" %}
+{% block title %}Успіх — ShopSite{% endblock %}
+{% block content %}
+  <a class="btn btn-link p-0 mb-3" href="{% url 'catalog:home' %}">← На головну</a>
+  <h1 class="mb-3">Дякуємо за замовлення!</h1>
+  <p>Ваше замовлення для <strong>{{ product.name }}</strong> прийнято.</p>
+{% endblock %}

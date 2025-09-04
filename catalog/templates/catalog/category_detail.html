@@ -1,0 +1,19 @@
+
+{% extends "catalog/base.html" %}
+{% block title %}Категорія — ShopSite{% endblock %}
+{% block content %}
+<a class="btn btn-link p-0 mb-3" href="{% url 'catalog:home' %}">← На головну</a>
+{% if category %}
+  <h1 class="mb-4">{{ category.name }}</h1>
+  <p>{{ category.description }}</p>
+  <ul>
+    {% for p in products %}
+      <li><a href="{% url 'catalog:product_detail' slug=p.slug %}">{{ p.name }}</a></li>
+    {% empty %}
+      <li>Немає товарів у цій категорії.</li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>Категорії ще не створені.</p>
+{% endif %}
+{% endblock %}

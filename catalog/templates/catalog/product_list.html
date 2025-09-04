@@ -1,0 +1,27 @@
+
+{% extends "catalog/base.html" %}
+{% block title %}Товари — ShopSite{% endblock %}
+{% block content %}
+<h1 class="mb-4">Товари</h1>
+{% if products %}
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+    {% for p in products %}
+      <div class="col">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title">{{ p.name }}</h5>
+            <p class="card-text small text-muted">{{ p.category.name }}</p>
+            <p class="card-text">{{ p.description|truncatewords:18 }}</p>
+          </div>
+          <div class="card-footer d-flex justify-content-between align-items-center">
+            <span class="fw-bold">{{ p.price }} ₴</span>
+            <a class="btn btn-primary btn-sm" href="{% url 'catalog:product_detail' slug=p.slug %}">Деталі</a>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+{% else %}
+  <p>Поки що немає товарів.</p>
+{% endif %}
+{% endblock %}
